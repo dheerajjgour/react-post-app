@@ -1,0 +1,103 @@
+.c-content {
+    background: #fff;
+    color: #000;
+    border-radius: 10px;
+    /* box-shadow: -3px 4px 6px 4px #ffffff2e; */
+    padding: 10px;
+    box-shadow: 0 8px 28px -6px #18274b1f;
+}
+.c-content button{
+  margin: 5px;
+}
+button.close {
+    color:red;
+    background:#fff;
+    border:1px solid #dacaca;
+    border-radius:50%;
+    line-height:0;
+    height:50px;
+    
+    width:50px;
+}
+.content-wrap {
+    display: grid;
+    gap: 20px;
+    background: #ebf2f7;
+    padding: 60px;
+    /* background: #5d56569e; */
+    grid-template-columns: 1fr 3fr;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px 5px #a49d9d99;
+}
+.reader{
+  background: #fff;
+  color: #000;
+  border-radius: 10px;
+  padding: 30px 20px;
+}
+.reader button{
+    margin:5px;
+}
+.card-container input{
+    padding:14px;
+    width:100%;
+    box-sizing:border-box;
+    border-radius:10px;
+    border:unset;
+    margin-bottom:30px;
+    background: #000;
+}
+form input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border-radius: 10px;
+}
+.flex .card{
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+.grid .card{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap:20px;
+}
+.pagination{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.pagination button{
+  margin: 5px;
+}
+
+.form-container{
+    padding: 50px;
+    border-radius: 20px;
+    background: #000;
+    position: relative;
+}
+.form{
+     position: fixed;
+     width:100%;
+     height: 100%;
+     display:flex;
+     justify-content:center;
+     align-items:center;
+     background: rgba(0,0,0,0.3); 
+     backdrop-filter: blur(5px); 
+}
+
+.form button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
